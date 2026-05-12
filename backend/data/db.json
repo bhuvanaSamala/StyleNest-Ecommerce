@@ -1,0 +1,21 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Men Shirt",
+      "category": "Fashion",
+      "subCategory": "Men",
+      "price": 799,
+      "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf"
+    },
+    {
+      "id": 2,
+      "name": "Women Dress",
+      "category": "Fashion",
+      "subCategory": "Women",
+      "price": 1499,
+      "image": "https://images.unsplash.com/photo-1520975922284-3f2c1d5c9b4f"
+    }
+  ],
+  "cart": []
+}
